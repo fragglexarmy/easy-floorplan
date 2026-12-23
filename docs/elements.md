@@ -356,6 +356,7 @@ its own state, so an open window behind a closed shutter shows both.
   default. Turn it on for a roll-up, which leaves only a thin line on the plan when raised.
 - **Shutter icon** does the same for the shutter. It is on when the opening has its own entity
   too, and off when only the shutter is bound.
+  ![A shutter alone has no badge by default. Turning on Shutter icon shows the same badge as a shutter paired with a door.](img/shutter-icon-alone.png)
 
 ### Examples
 
