@@ -88,7 +88,7 @@ editor and locking finished elements in place.
 
 | Guide | What it covers |
 | --- | --- |
-| [Shared floorplans](docs/shared-floorplan.md) | Display one source drawing across dashboards with independent view settings. |
+| [Shared floorplans](docs/shared-floorplan.md) | Display one source drawing across dashboards, with room selection, automatic framing and local devices. |
 | [Editor tasks](docs/editor-tasks.md) | Five walkthroughs: draw walls, place a door or window, bind a sensor, make a light glow, add a floor. |
 | <a name="locking-elements-in-place"></a>[Editor](docs/editor.md) | The workspace, zoom and phone layouts with screenshots, applying changes, plan check, locking and tracing. |
 | <a name="elements"></a><a name="devices"></a><a name="animations"></a><a name="press-feedback"></a><a name="doors-windows-skylights--passages"></a><a name="areas"></a><a name="live-position-trackers"></a><a name="presence-ripples"></a><a name="fans"></a>[Elements and controls](docs/elements.md) | Devices, openings, rooms, trackers and animations, with examples. |
