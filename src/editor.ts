@@ -990,7 +990,15 @@ export class FloorplanCardEditor extends LitElement {
     const base = { ...emptyConfig(config.type || "custom:easy-floorplan-card"), ...config };
     // Normalize to the floors model (migrating legacy single-floor configs) and
     // clear the legacy flat arrays so `floors` is the single source of truth.
-    const floors = getFloors(base).map((f) => structuredClone(f));
+    const floors = getFloors(base).map((f) => {
+      const floor = structuredClone(f);
+      // Only migrate the device's plan-room reference, never HA action targets.
+      floor.items = floor.items.map(({ area, planArea, ...item }) => {
+        const room = planArea ?? area;
+        return room == null ? item : { ...item, planArea: room };
+      });
+      return floor;
+    });
     this._config = {
       ...base,
       floors,
