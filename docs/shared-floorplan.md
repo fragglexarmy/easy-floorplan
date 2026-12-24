@@ -41,6 +41,13 @@ user must be able to read the source dashboard. YAML dashboards must also be
 accessible through Home Assistant's dashboard configuration API. Missing sources
 and access errors are shown on the receiving card, with a retry button.
 
+The editor and preview share simultaneous reads of the same dashboard on the
+same Home Assistant connection. Saving the source dashboard triggers a new read
+even if an earlier read is still pending. Reopening the card fetches a fresh copy.
+If the connection drops, the card retries up to twice, waiting half a second
+and then one second. Each attempt can take up to 30 seconds. A timeout or
+permission error stops automatic retries. You can retry manually after a failure.
+
 ## Inherited settings and overrides
 
 The complete drawing, including every floor and custom symbol, comes from the
